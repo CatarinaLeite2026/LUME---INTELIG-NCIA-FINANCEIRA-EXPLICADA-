@@ -366,11 +366,11 @@ A identidade visual utiliza a paleta institucional abaixo, tipografia CSS Manrop
 
 O menu de acessibilidade oferece texto maior, alto contraste, tema escuro experimental, nível de explicação da Lina e tour guiado. Há navegação por teclado em componentes interativos, mas não foi realizada auditoria formal de conformidade WCAG. A compatibilidade física com todos os modelos de Android e iPhone não está certificada.
 
-![Tela de entrada · versão 5.3](docs-lume-assets/entrada-mobile.png)
+![Tela de entrada · versão 5.3](entrada-mobile.png)
 
 Tela de entrada · versão 5.3
 
-![Dashboard · versão 5.3](docs-lume-assets/dashboard-mobile.png)
+![Dashboard · versão 5.3](dashboard-mobile.png)
 
 Dashboard · versão 5.3
 
